@@ -22,7 +22,7 @@
     /* ==========================================================================
        2. TIPOGRAFIA (Guide.png)
        ========================================================================== */
-    --font-family-main: 'Inter', sans-serif;
+    --font-family-primary: 'Inter', sans-serif;
 
     /* Tamanhos de Fonte (Font Sizes) */
     --font-size-h1: 56px;
