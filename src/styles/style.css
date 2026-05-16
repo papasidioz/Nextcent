@@ -1,0 +1,16 @@
+@import url(./global.css);
+
+header{
+    font-family: var(--font-family-primary);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: var(--color-neutral-silver);
+}
+
+.container-nav-header{
+    display: flex;
+    align-items: center;
+    gap: 166px;
+}
